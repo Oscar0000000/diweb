@@ -1,0 +1,40 @@
+#encabezado-tienda {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.aviso-oferta {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #fde047;
+}
+
+.catalogo {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.tarjeta-producto {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 1rem;
+  flex: 1;
+}
+
+.tarjeta-producto--destacada {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.boton-compra {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
