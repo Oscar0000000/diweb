@@ -1,0 +1,43 @@
+Analiza el siguiente código:
+<div id="principal">
+    <p class="mensaje destacado">
+        Hola, DAW
+    </p>
+</div>
+
+p {
+    color: blue;
+}
+
+.mensaje {
+    color: green;
+}
+
+p.destacado {
+    color: orange;
+}
+
+#principal p {
+    color: red;
+}
+
+.mensaje.destacado {
+    color: purple;
+}
+Responde:
+¿Qué color tendrá el texto?
+Tendrá color rojo
+
+¿Qué selector tiene mayor especificidad?
+El selector #principal p, por delante de .mensaje.destacado
+
+¿Qué ocurriría si eliminamos el selector #principal p?
+Ganaría #principal p,  no .mensaje.destacado, que tiene mayor especificidad que p.destacado y .mensaje, por lo que el texto pasaría a ser morado.
+
+¿Qué sucedería si añadimos otra regla .mensaje.destacado al final?
+Si #principal p sigue presente, no cambiaría nada y seguiría siendo rojo, porque el ID tiene mayor especificidad que dos clases. Si no existiera #principal p, prevalecería la última regla .mensaje.destacado por orden de aparición
+
+¿Qué buenas prácticas aplicarías para evitar este tipo de conflictos?
+Usar clases en lugar de IDs para dar estilo y mantener la especificidad baja y homogénea.
+Evitar cadenas largas de selectores o mezclar IDs con elementos/clases.
+Organizar el CSS de forma modular.
