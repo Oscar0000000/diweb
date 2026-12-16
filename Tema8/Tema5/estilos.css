@@ -1,0 +1,102 @@
+:root {
+    --color-principal: #263746;
+    --color-secundario: #fca311;
+    --color-fondo: #f2f2f2;
+    --color-superficie: #ffffff;
+    --color-texto: #333333;
+    --color-borde: #cccccc;
+    --espaciado: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    margin: 0;
+    color: var(--color-texto);
+}
+
+header {
+    background-color: var(--color-principal);
+    color: var(--color-superficie);
+    padding: var(--espaciado);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.servicios {
+    background-color: var(--color-superficie);
+    padding: var(--espaciado);
+    font-size: 0;
+}
+
+.tarjeta {
+    display: inline-block;
+    width: 31.333%;
+    padding: var(--espaciado);
+    border: 1px solid var(--color-borde);
+    margin: 0 1%;
+    vertical-align: top;
+    font-size: 16px;
+}
+
+.tarjeta:first-child {
+    margin-left: 0;
+}
+
+.tarjeta:last-child {
+    margin-right: 0;
+}
+
+.precio {
+    display: block;
+    color: var(--color-secundario);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contacto {
+    background-color: var(--color-superficie);
+    padding: var(--espaciado);
+    margin-top: 30px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-borde);
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: var(--color-principal);
+    color: var(--color-superficie);
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--color-secundario);
+}
+
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-superficie);
+    text-align: center;
+    padding: 15px;
+}
