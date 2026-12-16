@@ -1,0 +1,32 @@
+Dado el siguiente HTML:
+<main>
+    <h2>Noticias</h2>
+
+    <p>Noticia 1</p>
+    <p class="importante">Noticia 2</p>
+
+    <div>
+        <p>Noticia 3</p>
+    </div>
+
+    <h2>Deportes</h2>
+    <p>Noticia 4</p>
+</main>
+Indica qué elementos selecciona cada regla:
+main p { }
+
+main > p { }
+
+h2 + p { }
+
+h2 ~ p { }
+
+p.importante { }
+
+
+Respuestas:
+main p { }: Selecciona todos los párrafos (<p>) descendientes de <main> a cualquier nivel de profundidad noticia 1, noticia 2, noticia 3 y noticia 4.
+main > p { }: Selecciona únicamente los párrafos que son hijos directos de <main> noticia 1, noticia 2 y noticia 4, excluye noticia 3 porque está dentro de un <div>.
+h2 + p { }: Selecciona el primer <p> hermano inmediatamente posterior a un <h2> noticia 1 tras <h2> noticias</h2> y noticia 4 tras <h2>Deportes</h2>.
+h2 ~ p { }: Selecciona todos los <p> hermanos posteriores a un <h2> dentro del mismo padre noticia 1, noticia 2 y noticia 4, ya que todos son hermanos de algún <h2> dentro de <main>.
+p.importante { }: Selecciona los elementos <p> que tienen la clase importante noticia 2
