@@ -1,0 +1,41 @@
+Dado el siguiente HTML:
+<div id="contenedor">
+    <h1 class="titulo">Mi página</h1>
+
+    <p class="texto">Primer párrafo</p>
+
+    <p class="texto destacado">Segundo párrafo</p>
+
+    <section>
+        <p class="texto">Tercer párrafo</p>
+    </section>
+
+    <button class="boton">Enviar</button>
+</div>
+Escribe selectores CSS que permitan seleccionar:
+Todos los párrafos:
+Todos los párrafos: p
+
+El elemento con ID contenedor:
+El elemento con ID contenedor: #contenedor
+
+
+Los elementos con clase destacado:
+Los elementos con clase destacado: .destacado
+
+
+Los párrafos que tengan la clase texto:
+Los párrafos que tengan la clase texto: p.texto
+
+Los párrafos descendientes de section:
+Los párrafos descendientes de section: section p
+
+
+El botón:
+El botón: button o .boton
+
+El primer hijo de section:
+El primer hijo de section: section > :first-child
+
+El párrafo que tenga simultáneamente las clases texto y destacado:
+El párrafo que tenga simultáneamente las clases texto y destacado: p.texto.destacado
