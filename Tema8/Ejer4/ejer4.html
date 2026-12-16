@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú y Formulario</title>
+  <link rel="stylesheet" href="ejercicio4.css">
+</head>
+<body>
+  <nav class="menu-navegacion">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#visitado-ejemplo">Novedades</a></li>
+    </ul>
+  </nav>
+
+  <section class="formulario-contacto" id="contacto">
+    <h2>Formulario de contacto</h2>
+    <form>
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+      </div>
+
+      <div class="campo">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com">
+      </div>
+
+      <div class="campo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta..."></textarea>
+      </div>
+
+      <div class="campo-check">
+        <input type="checkbox" id="acepto" name="acepto">
+        <label for="acepto">Acepto la política de privacidad</label>
+      </div>
+
+      <div class="campo">
+        <label for="codigo-promo">Código promocional (deshabilitado)</label>
+        <input type="text" id="codigo-promo" value="NO-DISPONIBLE" disabled>
+      </div>
+
+      <button type="submit" class="btn-enviar">Enviar mensaje</button>
+      <button type="button" class="btn-enviar" disabled>Botón deshabilitado</button>
+    </form>
+  </section>
+</body>
+</html>
